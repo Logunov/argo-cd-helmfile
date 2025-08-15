@@ -95,7 +95,7 @@ repoServer:
     args:
       - wget -qO /custom-tools/argo-cd-helmfile.sh https://raw.githubusercontent.com/travisghansen/argo-cd-helmfile/master/src/argo-cd-helmfile.sh &&
         chmod +x /custom-tools/argo-cd-helmfile.sh &&
-        wget -qO /custom-tools/helmfile https://github.com/roboll/helmfile/releases/download/v0.138.7/helmfile_linux_amd64 &&
+        wget -qO- https://github.com/helmfile/helmfile/releases/download/v1.1.5/helmfile_1.1.5_linux_amd64.tar.gz | tar zxv -C /custom-tools helmfile &&
         chmod +x /custom-tools/helmfile
     volumeMounts:
       - mountPath: /custom-tools
